@@ -16,7 +16,6 @@
 #include <limits>
 #include <numeric>
 #include <cassert>
-#include <iostream>
 
 // Hardcoded stride for 24bpp RGB since Sixel has no alpha support
 // Using pixfmt_type_24 format exclusively for this device
