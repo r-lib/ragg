@@ -2,10 +2,28 @@
 
 ## ragg (development version)
 
+- New [`agg_sixel()`](https://ragg.r-lib.org/dev/reference/agg_sixel.md)
+  graphics device that renders plots to the terminal using the Sixel
+  bitmap graphics protocol. The image is written to standard output when
+  the device is closed with
+  [`dev.off()`](https://rdrr.io/r/grDevices/dev.html), and requires a
+  Sixel-capable terminal emulator
+  ([\#223](https://github.com/r-lib/ragg/issues/223))
+- ragg is now variable font aware. Axis settings travel through shaping
+  via the new `FontSettings2` C API in textshaping and are honoured both
+  in regular text rendering and in the `glyph()` device callback (R \>=
+  4.6.0), which now reads the variations carried by `grid::glyphFont()`.
+  Variation coordinates are part of the AGG font cache key so glyphs are
+  cached per instance of the font, and the device now advertises the
+  `variableFonts` capability
 - Glyph loading now bypasses embedded bitmap strikes in scalable fonts,
   which failed to render at specific font sizes with certain fonts (e.g.
   Calibri and Arial on Windows) and silently produced missing text
   ([\#219](https://github.com/r-lib/ragg/issues/219))
+- Glyphs missing from the selected bitmap strike of a non-scalable font
+  (e.g. newer emoji in Apple Color Emoji at sizes whose strike lacks
+  artwork) now fall back to the nearest strike that carries the glyph
+  and are scaled to the requested size, instead of silently disappearing
 - Fixed undefined behaviour (flagged by ASAN as `memcpy-param-overlap`)
   when the font cache pool evicted a font, by using `memmove` for the
   overlapping array shift in the vendored AGG font cache

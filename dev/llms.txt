@@ -138,6 +138,8 @@ rendering code, so the only difference is in their output formats.
   to a PPM file
 - [`agg_record()`](https://ragg.r-lib.org/dev/reference/agg_record.md) :
   Capture drawing instructions without rendering
+- [`agg_sixel()`](https://ragg.r-lib.org/dev/reference/agg_sixel.md) :
+  Draw to the standard output using Sixel graphics
 
 # Articles
 

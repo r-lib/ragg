@@ -717,7 +717,7 @@ sessioninfo::session_info()
 #>  collate  C.UTF-8
 #>  ctype    C.UTF-8
 #>  tz       UTC
-#>  date     2026-11-12
+#>  date     2026-12-08
 #>  pandoc   3.8.3 @ /opt/hostedtoolcache/pandoc/3.8.3/x64/ (via rmarkdown)
 #>  quarto   NA
 #> 
@@ -736,7 +736,7 @@ sessioninfo::session_info()
 #>  fastmap        1.2.0      2024-05-15 [1] RSPM
 #>  fs             2.1.0      2026-04-18 [1] RSPM
 #>  generics       0.1.4      2025-05-09 [1] RSPM
-#>  ggplot2      * 4.0.3      2026-04-22 [1] RSPM
+#>  ggplot2      * 4.0.5      2026-12-03 [1] RSPM
 #>  ggridges       0.5.7      2025-08-27 [1] RSPM
 #>  glue           1.8.1      2026-04-17 [1] RSPM
 #>  gtable         0.3.6      2024-10-25 [1] RSPM
@@ -759,22 +759,22 @@ sessioninfo::session_info()
 #>  profmem        0.7.0      2025-05-02 [1] RSPM
 #>  purrr          1.2.2      2026-04-10 [1] RSPM
 #>  R6             2.6.1      2025-02-15 [1] RSPM
-#>  ragg         * 1.5.2.9000 2026-11-12 [1] local
+#>  ragg         * 1.5.2.9000 2026-12-08 [1] local
 #>  RColorBrewer   1.1-3      2022-04-03 [1] RSPM
 #>  rlang          1.3.0      2026-07-05 [1] RSPM
 #>  rmarkdown      2.32       2026-09-01 [1] RSPM
-#>  S7             0.2.2      2026-04-22 [1] RSPM
-#>  sass           0.4.10     2025-04-11 [1] RSPM
+#>  S7             1.0.1      2026-12-04 [1] RSPM
+#>  sass           0.5.0      2026-11-20 [1] RSPM
 #>  scales         1.4.0      2025-04-24 [1] RSPM
 #>  sessioninfo    1.2.4      2026-06-04 [1] RSPM
-#>  systemfonts    1.3.2      2026-03-05 [1] RSPM
-#>  textshaping    1.0.5      2026-03-06 [1] RSPM
+#>  systemfonts    1.3.5      2026-12-03 [1] RSPM
+#>  textshaping    1.1.0      2026-11-20 [1] RSPM
 #>  tibble         3.3.1      2026-01-11 [1] RSPM
 #>  tidyr          1.3.2      2025-12-19 [1] RSPM
 #>  tidyselect     1.2.1      2024-03-11 [1] RSPM
 #>  vctrs          0.7.3      2026-04-11 [1] RSPM
 #>  withr          3.0.3      2026-06-19 [1] RSPM
-#>  xfun           0.62       2026-10-16 [1] RSPM
+#>  xfun           0.63       2026-11-30 [1] RSPM
 #>  yaml           2.3.12     2025-12-10 [1] RSPM
 #> 
 #>  [1] /home/runner/work/_temp/Library

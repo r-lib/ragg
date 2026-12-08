@@ -415,7 +415,7 @@ sessioninfo::session_info()
 #>  collate  C.UTF-8
 #>  ctype    C.UTF-8
 #>  tz       UTC
-#>  date     2026-11-12
+#>  date     2026-12-08
 #>  pandoc   3.8.3 @ /opt/hostedtoolcache/pandoc/3.8.3/x64/ (via rmarkdown)
 #>  quarto   NA
 #> 
@@ -439,15 +439,15 @@ sessioninfo::session_info()
 #>  otel          0.3.0      2026-11-07 [1] RSPM
 #>  pkgdown       2.2.1      2026-07-07 [1] RSPM
 #>  R6            2.6.1      2025-02-15 [1] RSPM
-#>  ragg        * 1.5.2.9000 2026-11-12 [1] local
+#>  ragg        * 1.5.2.9000 2026-12-08 [1] local
 #>  Rcpp          1.1.2      2026-07-05 [1] RSPM
 #>  rlang         1.3.0      2026-07-05 [1] RSPM
 #>  rmarkdown     2.32       2026-09-01 [1] RSPM
-#>  sass          0.4.10     2025-04-11 [1] RSPM
+#>  sass          0.5.0      2026-11-20 [1] RSPM
 #>  sessioninfo   1.2.4      2026-06-04 [1] RSPM
-#>  systemfonts   1.3.2      2026-03-05 [1] RSPM
-#>  textshaping   1.0.5      2026-03-06 [1] RSPM
-#>  xfun          0.62       2026-10-16 [1] RSPM
+#>  systemfonts   1.3.5      2026-12-03 [1] RSPM
+#>  textshaping   1.1.0      2026-11-20 [1] RSPM
+#>  xfun          0.63       2026-11-30 [1] RSPM
 #>  yaml          2.3.12     2025-12-10 [1] RSPM
 #> 
 #>  [1] /home/runner/work/_temp/Library
