@@ -87,6 +87,6 @@ file <- tempfile(fileext = '.ppm')
 agg_ppm(file)
 plot(sin, -pi, 2*pi)
 dev.off()
-#> agg_record_20d55c275218 
+#> agg_record_1ee27fde3bb0 
 #>                       2 
 ```

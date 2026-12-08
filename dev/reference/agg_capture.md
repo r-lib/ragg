@@ -92,8 +92,8 @@ raster <- cap()
 raster_n <- cap(native = TRUE)
 
 dev.off()
-#> agg_record_20d5e62bf7b 
-#>                      2 
+#> agg_record_1ee26cffb1f7 
+#>                       2 
 
 # Look at the output
 plot(as.raster(raster))

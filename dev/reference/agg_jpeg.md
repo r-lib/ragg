@@ -119,6 +119,6 @@ file <- tempfile(fileext = '.jpeg')
 agg_jpeg(file, quality = 50)
 plot(sin, -pi, 2*pi)
 dev.off()
-#> agg_record_20d555ccd854 
+#> agg_record_1ee213ac2245 
 #>                       2 
 ```

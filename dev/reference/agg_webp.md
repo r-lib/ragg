@@ -95,6 +95,6 @@ file <- tempfile(fileext = '.webp')
 agg_webp(file)
 plot(sin, -pi, 2*pi)
 dev.off()
-#> agg_record_20d56a6c17c 
-#>                      2 
+#> agg_record_1ee264e6e27a 
+#>                       2 
 ```

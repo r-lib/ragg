@@ -22,6 +22,9 @@ Useful links:
 
 Authors:
 
+- Thomas Lin Pedersen <thomas.pedersen@posit.co>
+  ([ORCID](https://orcid.org/0000-0002-5147-4711))
+
 - Maxim Shemanarev (Author of AGG) \[copyright holder\]
 
 Other contributors:
@@ -34,5 +37,5 @@ Other contributors:
 
 - Spencer Garrett (Contributor to AGG) \[contributor\]
 
-- Posit Software, PBC ([ROR](https://ror.org/03wc8by49)) \[copyright
-  holder, funder\]
+- Posit Software, PBC (ROR: 03wc8by49, `https://ror.org/03wc8by49`)
+  \[copyright holder, funder\]
