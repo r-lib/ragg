@@ -1,4 +1,4 @@
-# ragg (development version)
+# ragg 1.6.0
 
 * New `agg_sixel()` graphics device that renders plots to the terminal using
   the Sixel bitmap graphics protocol. The image is written to standard output
