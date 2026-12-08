@@ -51,7 +51,7 @@ the pixel grid. This will prevent anti-aliasing artifacts when two
 rectangles are touching at their border.}
 
 \item{compression}{The compression type to use for the image data. The
-standard options from the \code{\link[grDevices:png]{grDevices::tiff()}} function are available under
+standard options from the \code{\link[grDevices:tiff]{grDevices::tiff()}} function are available under
 the same name.}
 
 \item{bitsize}{Should the device record colour as 8 or 16bit}

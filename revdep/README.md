@@ -1,10 +1,9 @@
 # Revdeps
 
-## Failed to check (3)
+## Failed to check (2)
 
-|package     |version |error |warning |note |
-|:-----------|:-------|:-----|:-------|:----|
-|brms        |?       |      |        |     |
-|ClustAssess |?       |      |        |     |
-|SUMO        |?       |      |        |     |
+|package   |version |error |warning |note |
+|:---------|:-------|:-----|:-------|:----|
+|artma     |?       |      |        |     |
+|tidybayes |?       |      |        |     |
 

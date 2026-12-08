@@ -14,15 +14,21 @@ export(font_feature)
 export(get_font_features)
 export(register_font)
 export(register_variant)
-importFrom(grDevices,dev.capture)
-importFrom(grDevices,dev.cur)
-importFrom(grDevices,dev.list)
-importFrom(grDevices,dev.off)
-importFrom(grDevices,dev.set)
-importFrom(systemfonts,font_feature)
-importFrom(systemfonts,match_font)
-importFrom(systemfonts,register_font)
-importFrom(systemfonts,register_variant)
-importFrom(textshaping,get_font_features)
-importFrom(textshaping,text_width)
+importFrom(grDevices,
+  dev.capture,
+  dev.cur,
+  dev.list,
+  dev.off,
+  dev.set
+)
+importFrom(systemfonts,
+  font_feature,
+  match_font,
+  register_font,
+  register_variant
+)
+importFrom(textshaping,
+  get_font_features,
+  text_width
+)
 useDynLib(ragg, .registration = TRUE)

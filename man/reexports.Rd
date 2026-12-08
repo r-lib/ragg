@@ -14,8 +14,8 @@ These objects are imported from other packages. Follow the links
 below to see their documentation.
 
 \describe{
-  \item{systemfonts}{\code{\link[systemfonts]{font_feature}}, \code{\link[systemfonts]{register_font}}, \code{\link[systemfonts]{register_variant}}}
+  \item{systemfonts}{\code{\link[systemfonts:font_feature]{font_feature()}}, \code{\link[systemfonts:register_font]{register_font()}}, \code{\link[systemfonts:register_variant]{register_variant()}}}
 
-  \item{textshaping}{\code{\link[textshaping]{get_font_features}}}
+  \item{textshaping}{\code{\link[textshaping:get_font_features]{get_font_features()}}}
 }}
 
