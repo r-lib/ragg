@@ -1,5 +1,9 @@
 # ragg (development version)
 
+* New `agg_sixel()` graphics device that renders plots to the terminal using
+  the Sixel bitmap graphics protocol. The image is written to standard output
+  when the device is closed with `dev.off()`, and requires a Sixel-capable
+  terminal emulator (#223)
 * ragg is now variable font aware. Axis settings travel through shaping via
   the new `FontSettings2` C API in textshaping and are honoured both in
   regular text rendering and in the `glyph()` device callback (R >= 4.6.0),
