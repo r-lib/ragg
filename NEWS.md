@@ -1,3 +1,5 @@
+# ragg (development version)
+
 # ragg 1.6.0
 
 * New `agg_sixel()` graphics device that renders plots to the terminal using
