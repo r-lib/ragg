@@ -117,6 +117,6 @@ file <- tempfile(fileext = '.tiff')
 agg_tiff(file, compression = 'lzw+p')
 plot(sin, -pi, 2*pi)
 dev.off()
-#> agg_record_20e642345f71 
-#>                       2 
+#> agg_record_1fa2f97cde8 
+#>                      2 
 ```

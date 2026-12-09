@@ -1,5 +1,67 @@
 # Changelog
 
+## ragg 1.6.0
+
+- New [`agg_sixel()`](https://ragg.r-lib.org/reference/agg_sixel.md)
+  graphics device that renders plots to the terminal using the Sixel
+  bitmap graphics protocol. The image is written to standard output when
+  the device is closed with
+  [`dev.off()`](https://rdrr.io/r/grDevices/dev.html), and requires a
+  Sixel-capable terminal emulator
+  ([\#223](https://github.com/r-lib/ragg/issues/223))
+- ragg is now variable font aware. Axis settings travel through shaping
+  via the new `FontSettings2` C API in textshaping and are honoured both
+  in regular text rendering and in the `glyph()` device callback (R \>=
+  4.6.0), which now reads the variations carried by `grid::glyphFont()`.
+  Variation coordinates are part of the AGG font cache key so glyphs are
+  cached per instance of the font, and the device now advertises the
+  `variableFonts` capability
+- Glyph loading now bypasses embedded bitmap strikes in scalable fonts,
+  which failed to render at specific font sizes with certain fonts (e.g.
+  Calibri and Arial on Windows) and silently produced missing text
+  ([\#219](https://github.com/r-lib/ragg/issues/219))
+- Glyphs missing from the selected bitmap strike of a non-scalable font
+  (e.g. newer emoji in Apple Color Emoji at sizes whose strike lacks
+  artwork) now fall back to the nearest strike that carries the glyph
+  and are scaled to the requested size, instead of silently disappearing
+- Fixed undefined behaviour (flagged by ASAN as `memcpy-param-overlap`)
+  when the font cache pool evicted a font, by using `memmove` for the
+  overlapping array shift in the vendored AGG font cache
+  ([\#222](https://github.com/r-lib/ragg/issues/222))
+- Fixed a range of memory safety issues uncovered in a review of the C++
+  code:
+  - Pixel buffer sizes are now computed with overflow checks, preventing
+    heap corruption when opening devices with extreme dimensions
+  - Sub-pixel tiling patterns are now a clean error instead of a crash
+    in the tile renderer
+  - Failed allocations when creating masks, patterns, and groups can no
+    longer result in double frees
+  - 16-bit TIFF output no longer passes a malformed ExtraSamples tag to
+    libtiff which could crash on transparent backgrounds
+- R errors or interrupts raised while recording clipping paths, masks,
+  patterns, or groups no longer leak memory or leave the device in a
+  broken recording state where subsequent drawing silently disappears
+- Removed clip paths and masks are no longer referenced by the device,
+  avoiding potential use-after-free
+- Fixed a segfault that could occur when a font failed to load after
+  another font had been used, due to a stale font cache
+- Device ids are now unique across device types, fixing a potential font
+  mixup when different device types were open simultaneously
+- 16-bit devices now render masks with the correct colours (previously
+  mask colours were misinterpreted, e.g. a solid black mask rendered
+  almost white)
+- libjpeg errors (e.g. write failures) no longer terminate the R session
+- libpng write failures no longer leak file handles
+- TIFF writing no longer leaks a file handle per saved page and is
+  unicode-aware on Windows for both 8- and 16-bit output
+- The `smoothing` and `method` arguments of
+  [`agg_jpeg()`](https://ragg.r-lib.org/reference/agg_jpeg.md) are now
+  respected (they were previously reset by libjpeg defaults)
+- WebP save failures with `options(warn = 2)` no longer skip resource
+  cleanup
+- `drawGlyph()` now translates all glyph positions correctly inside
+  patterns and no longer mutates R’s coordinate arrays
+
 ## ragg 1.5.2
 
 CRAN release: 2026-03-23

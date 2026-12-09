@@ -83,7 +83,7 @@ agg_record()
 plot(1:10, 1:10)
 rec <- recordPlot()
 dev.off()
-#> agg_record_20e61155b56e 
+#> agg_record_1fa252ba6c6d 
 #>                       2 
 
 # Replay these on another device
@@ -91,6 +91,6 @@ file <- tempfile(fileext = '.png')
 agg_png(file)
 replayPlot(rec)
 dev.off()
-#> agg_record_20e61155b56e 
+#> agg_record_1fa252ba6c6d 
 #>                       2 
 ```
