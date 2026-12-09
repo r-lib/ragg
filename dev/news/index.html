@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ragg</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.5.2.9000</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.6.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -46,6 +46,9 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="ragg-development-version">ragg (development version)<a class="anchor" aria-label="anchor" href="#ragg-development-version"></a></h2>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.6.0" id="ragg-160">ragg 1.6.0<a class="anchor" aria-label="anchor" href="#ragg-160"></a></h2>
 <ul><li>New <code><a href="../reference/agg_sixel.html">agg_sixel()</a></code> graphics device that renders plots to the terminal using the Sixel bitmap graphics protocol. The image is written to standard output when the device is closed with <code><a href="https://rdrr.io/r/grDevices/dev.html" class="external-link">dev.off()</a></code>, and requires a Sixel-capable terminal emulator (<a href="https://github.com/r-lib/ragg/issues/223" class="external-link">#223</a>)</li>
 <li>ragg is now variable font aware. Axis settings travel through shaping via the new <code>FontSettings2</code> C API in textshaping and are honoured both in regular text rendering and in the <code>glyph()</code> device callback (R &gt;= 4.6.0), which now reads the variations carried by <code>grid::glyphFont()</code>. Variation coordinates are part of the AGG font cache key so glyphs are cached per instance of the font, and the device now advertises the <code>variableFonts</code> capability</li>
 <li>Glyph loading now bypasses embedded bitmap strikes in scalable fonts, which failed to render at specific font sizes with certain fonts (e.g. Calibri and Arial on Windows) and silently produced missing text (<a href="https://github.com/r-lib/ragg/issues/219" class="external-link">#219</a>)</li>

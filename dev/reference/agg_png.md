@@ -98,6 +98,6 @@ file <- tempfile(fileext = '.png')
 agg_png(file)
 plot(sin, -pi, 2*pi)
 dev.off()
-#> agg_record_1ee27adb1d7f 
+#> agg_record_1fb2670b1927 
 #>                       2 
 ```
