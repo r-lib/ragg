@@ -648,7 +648,7 @@ agg_webp_anim <- function(
     stop('loop count must be non-negative', call. = FALSE)
   }
 
-  file <- validate_path(filename)
+  file <- validate_path(filename, format = FALSE)
   dim <- get_dims(width, height, units, res)
   background <- if (missing(bg)) background else bg
 
