@@ -31,14 +31,29 @@ get_dims <- function(width, height, units, res) {
   as.integer(dims)
 }
 
-validate_path <- function(path) {
+validate_path <- function(path, format = TRUE) {
   dir <- dirname(path)
-  if (!dir.exists(dir)) {
-    dir.create(dir, recursive = TRUE)
+  # Devices with `format = TRUE` pass `path` to snprintf(), which writes `%%` as
+  # `%`. The directory is created as it will be written and escaped again. A
+  # directory with a page number format, such as `%d`, is left to the device.
+  # Devices with `format = FALSE` write `path` as given.
+  if (!format || !grepl("%", gsub("%%", "", dir, fixed = TRUE), fixed = TRUE)) {
+    if (format) {
+      dir <- gsub("%%", "%", dir, fixed = TRUE)
+    }
+    if (!dir.exists(dir)) {
+      dir.create(dir, recursive = TRUE)
+    }
+    dir <- normalizePath(dir)
+    if (format) {
+      dir <- gsub("%", "%%", dir, fixed = TRUE)
+    }
   }
-  dir <- normalizePath(dir)
   path <- file.path(dir, basename(path))
-  if (grepl("(?<!%)%(?!%)(?![#0 ,+-]*[0-9.]*[diouxX])", path, perl = TRUE)) {
+  if (
+    format &&
+      grepl("(?<!%)%(?!%)(?![#0 ,+-]*[0-9.]*[diouxX])", path, perl = TRUE)
+  ) {
     stop(
       "Invalid path. Only use C-style formatting intended for numbers (%d, %i, %o, %u, %x, %X)"
     )

@@ -1,5 +1,12 @@
 # ragg (development version)
 
+* Devices that number their pages now create the output directory as it is
+  written. `%%` in the directory becomes `%`, a `%` in the absolute path of the
+  directory no longer gives an "Invalid path" error, and a directory with a
+  page number format such as `%d` is no longer created literally.
+  `agg_webp_anim()` accepts any `%` in its path, because it writes the path as
+  given.
+
 # ragg 1.6.0
 
 * New `agg_sixel()` graphics device that renders plots to the terminal using
